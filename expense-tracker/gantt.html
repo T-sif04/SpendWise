@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>SpendWise – Project Gantt Chart</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        background: #0f172a;
+        color: #e5e7eb;
+        padding: 30px;
+      }
+
+      h1 {
+        margin-bottom: 20px;
+      }
+
+      .gantt {
+        display: grid;
+        grid-template-columns: 260px repeat(16, 1fr);
+        gap: 6px;
+        align-items: center;
+      }
+
+      .header {
+        text-align: center;
+        font-weight: bold;
+        font-size: 12px;
+        opacity: 0.8;
+      }
+
+      .month {
+        grid-column: span 4;
+        text-align: center;
+        font-weight: bold;
+        border-bottom: 1px solid #334155;
+        padding-bottom: 4px;
+      }
+
+      .task {
+        font-size: 13px;
+        padding-right: 10px;
+      }
+
+      .bar {
+        height: 20px;
+        border-radius: 6px;
+      }
+
+      .done {
+        background: linear-gradient(90deg, #22c55e, #16a34a);
+      }
+
+      .progress {
+        background: linear-gradient(90deg, #3b82f6, #6366f1);
+      }
+
+      .planned {
+        background: linear-gradient(90deg, #f59e0b, #d97706);
+      }
+
+      .empty {
+        background: transparent;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>SpendWise – Project Timeline (Weeks)</h1>
+
+    <div class="gantt">
+      <!-- MONTH HEADERS -->
+      <div></div>
+      <div class="month">January</div>
+      <div class="month">February</div>
+      <div class="month">March</div>
+      <div class="month">April</div>
+
+      <!-- WEEK HEADERS -->
+      <div></div>
+      <div class="header">W1</div>
+      <div class="header">W2</div>
+      <div class="header">W3</div>
+      <div class="header">W4</div>
+
+      <div class="header">W1</div>
+      <div class="header">W2</div>
+      <div class="header">W3</div>
+      <div class="header">W4</div>
+
+      <div class="header">W1</div>
+      <div class="header">W2</div>
+      <div class="header">W3</div>
+      <div class="header">W4</div>
+
+      <div class="header">W1</div>
+      <div class="header">W2</div>
+      <div class="header">W3</div>
+      <div class="header">W4</div>
+
+      <!-- TASKS -->
+
+      <!-- Frontend Prototype -->
+      <div class="task">Frontend Prototype Development</div>
+      <div class="bar done" style="grid-column: span 4"></div>
+      <div class="empty" style="grid-column: span 12"></div>
+
+      <!-- IPD Refinement -->
+      <div class="task">Prototype Refinement (IPD)</div>
+      <div class="empty" style="grid-column: span 4"></div>
+      <div class="bar done" style="grid-column: span 4"></div>
+      <div class="empty" style="grid-column: span 8"></div>
+
+      <!-- Backend Development -->
+      <div class="task">Backend & Advanced Features</div>
+      <div class="empty" style="grid-column: span 8"></div>
+      <div class="bar progress" style="grid-column: span 6"></div>
+      <div class="empty" style="grid-column: span 2"></div>
+
+      <!-- Testing -->
+      <div class="task">System Testing & Bug Fixing</div>
+      <div class="empty" style="grid-column: span 10"></div>
+      <div class="bar planned" style="grid-column: span 3"></div>
+      <div class="empty" style="grid-column: span 3"></div>
+
+      <!-- Documentation -->
+      <div class="task">Final Documentation & Submission</div>
+      <div class="empty" style="grid-column: span 12"></div>
+      <div class="bar planned" style="grid-column: span 4"></div>
+    </div>
+  </body>
+</html>

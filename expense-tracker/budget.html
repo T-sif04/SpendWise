@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Budget | SpendWise</title>
+
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="navbar">
+      <div class="brand">
+        <img src="assets/logo.svg" alt="SpendWise logo" />
+        <span>SpendWise</span>
+      </div>
+
+      <nav>
+        <a href="index.html">Dashboard</a>
+        <a href="add-expense.html">Add Expense</a>
+        <a href="expenses.html">Expenses</a>
+        <a href="budget.html" class="active">Budget</a>
+        <a href="savings.html">Savings</a>
+      </nav>
+
+      <div style="display: flex; gap: 0.5rem;">
+        <button id="helpBtn" class="small-btn">?</button>
+        <button id="themeToggle">🌙</button>
+      </div>
+    </header>
+
+    <main class="container">
+      <div class="card budget-card">
+        <h2>Monthly Budget</h2>
+
+        <input id="budgetInput" type="number" />
+        <button id="saveBudget" class="primary-btn">Save Budget</button>
+
+        <div class="budget-summary">
+          <strong id="spentAmount">£0.00</strong>
+          <strong id="remainingAmount">£0.00</strong>
+        </div>
+
+        <div class="progress-bar">
+          <div id="progressFill"></div>
+        </div>
+
+        <p id="budgetMessage"></p>
+      </div>
+    </main>
+
+    <div id="helpModal" class="modal hidden">
+      <div class="modal-content">
+        <h3>About SpendWise</h3>
+        <p>Track and manage your monthly budget effectively.</p>
+        <button id="closeHelp" class="primary-btn">Close</button>
+      </div>
+    </div>
+
+    <script src="js/theme.js"></script>
+    <script src="js/data.js"></script>
+    <script src="js/budget.js"></script>
+  </body>
+</html>

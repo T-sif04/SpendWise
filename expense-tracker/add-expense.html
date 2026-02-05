@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Add Expense | SpendWise</title>
+
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="navbar">
+      <div class="brand">
+        <img src="assets/logo.svg" alt="SpendWise logo" />
+        <span>SpendWise</span>
+      </div>
+
+      <nav>
+        <a href="index.html">Dashboard</a>
+        <a href="add-expense.html" class="active">Add Expense</a>
+        <a href="expenses.html">Expenses</a>
+        <a href="budget.html">Budget</a>
+        <a href="savings.html">Savings</a>
+      </nav>
+
+      <div style="display: flex; gap: 0.5rem;">
+        <button id="helpBtn" class="small-btn">?</button>
+        <button id="themeToggle">🌙</button>
+      </div>
+    </header>
+
+    <main class="container">
+      <div class="card form-card animate-in">
+        <h2>Add New Expense</h2>
+
+        <form id="expenseForm" class="expense-form">
+          <div class="form-group">
+            <label>Title</label>
+            <input id="title" type="text" required />
+          </div>
+
+          <div class="form-group">
+            <label>Amount (£)</label>
+            <input id="amount" type="number" required />
+          </div>
+
+          <div class="form-group">
+            <label>Category</label>
+            <select id="category"></select>
+          </div>
+
+          <div class="form-group hidden" id="customCategoryBox">
+            <label>New Category</label>
+            <input id="newCategory" type="text" />
+          </div>
+
+          <div class="form-group">
+            <label>Date</label>
+            <input id="date" type="date" required />
+          </div>
+
+          <button class="primary-btn" type="submit">Add Expense</button>
+        </form>
+      </div>
+    </main>
+
+    <div id="helpModal" class="modal hidden">
+      <div class="modal-content">
+        <h3>About SpendWise</h3>
+        <p>SpendWise helps students track expenses and plan finances.</p>
+        <button id="closeHelp" class="primary-btn">Close</button>
+      </div>
+    </div>
+
+    <script src="js/theme.js"></script>
+    <script src="js/data.js"></script>
+    <script src="js/addExpense.js"></script>
+  </body>
+</html>

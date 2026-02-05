@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Savings | SpendWise</title>
+
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="navbar">
+      <div class="brand">
+        <img src="assets/logo.svg" alt="SpendWise logo" />
+        <span>SpendWise</span>
+      </div>
+
+      <nav>
+        <a href="index.html">Dashboard</a>
+        <a href="add-expense.html">Add Expense</a>
+        <a href="expenses.html">Expenses</a>
+        <a href="budget.html">Budget</a>
+        <a href="savings.html" class="active">Savings</a>
+      </nav>
+
+      <div style="display: flex; gap: 0.5rem;">
+        <button id="helpBtn" class="small-btn">?</button>
+        <button id="themeToggle">🌙</button>
+      </div>
+    </header>
+
+    <main class="container">
+      <div class="card form-card animate-in">
+        <h2>Savings Goal Planner</h2>
+
+        <form id="goalForm" class="expense-form">
+          <input id="goalTitle" type="text" placeholder="Goal title" required />
+          <input id="goalAmount" type="number" placeholder="Target (£)" required />
+          <select id="timeUnit">
+            <option value="weeks">Weeks</option>
+            <option value="months">Months</option>
+            <option value="years">Years</option>
+          </select>
+          <input id="duration" type="number" placeholder="Duration" required />
+          <button class="primary-btn" type="submit">
+            Calculate Savings
+          </button>
+        </form>
+
+        <div id="result" class="hidden">
+          <h3 id="goalName"></h3>
+          <p id="resultText"></p>
+          <div class="progress-bar">
+            <div id="progressFill"></div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <div id="helpModal" class="modal hidden">
+      <div class="modal-content">
+        <h3>About SpendWise</h3>
+        <p>Plan and visualise your savings goals.</p>
+        <button id="closeHelp" class="primary-btn">Close</button>
+      </div>
+    </div>
+
+    <script src="js/theme.js"></script>
+    <script src="js/savings.js"></script>
+  </body>
+</html>
